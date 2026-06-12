@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI/ML Roadmap — 13 Jun – 5 Jul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-brain"></i></span>
+        <div>
+          <div class="logo-title">AI/ML Roadmap</div>
+          <div class="logo-sub">13 Jun – 5 Jul · 23 Days · 3 Roles</div>
+        </div>
+      </div>
+      <div class="header-stats">
+        <div class="stat"><span class="stat-num">23</span><span class="stat-label">Days</span></div>
+        <div class="stat"><span class="stat-num">11</span><span class="stat-label">Projects</span></div>
+        <div class="stat"><span class="stat-num">55+</span><span class="stat-label">DSA Qs</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="container">
+  <div class="phase-tabs">
+    <button class="phase-btn active" data-phase="all">All Phases</button>
+    <button class="phase-btn" data-phase="0">Phase 1</button>
+    <button class="phase-btn" data-phase="1">Phase 2</button>
+    <button class="phase-btn" data-phase="2">Phase 3</button>
+    <button class="phase-btn" data-phase="3">Phase 4</button>
+    <button class="phase-btn" data-phase="4">Final</button>
+  </div>
+  <div class="days-grid" id="grid"></div>
+</div>
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal-content" id="modal-content"></div>
+  </div>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
